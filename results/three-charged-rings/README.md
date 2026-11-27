@@ -1,17 +1,23 @@
-# Three charged rings on a sphere
+# A twist transition for three charged rings on a sphere
 
-**Status:** Private proof draft. Novelty and independent human review are pending.
+**Status:** Public research draft. Novelty not established; not peer reviewed.
 
-## Question
+[Read the paper](paper.md) · [Download the PDF](paper.pdf) · [Review record](REVIEW.md)
 
-Place three equally populated regular polygons of unit charges at heights −h, 0, and h on a unit sphere. The rings can rotate about their common axis, but the vertices on each ring remain equally spaced. How do the minimizing twists depend on h and the number of charges per ring?
+Three equally populated regular polygons of unit charges lie at heights −h, 0, and h on a unit sphere. The rings can rotate about their common axis, but the vertices on each ring remain equally spaced.
 
-## Scope
+The paper gives a unique threshold at which the outer phases switch from split to aligned. It gives exact thresholds for one and two charges per ring, bounds the large-ring limiting constant, and shows that near the equator the rigid optimum can be beaten when individual charges may slide along their own latitudes, even though it remains a strict local minimum modulo common rotation.
 
-The draft studies a transition from split outer phases to alignment, its large-ring behavior, and a failure of the rigid minimum to stay globally optimal when charges can slide independently. These are questions about a restricted model. The work does not solve the unrestricted Thomson problem.
+This is a constrained Coulomb problem. It does not resolve the unrestricted Thomson problem.
 
-## Review targets
+## Reproduce the interval checks
 
-Check the uniqueness argument for the transition, the asymptotic calculation, and the assumptions of the counterexample. Compare with prior work on Coulomb minima under geometric constraints before making a novelty claim.
+From this directory:
 
-[Review record](REVIEW.md)
+```sh
+python3 checks/limit_bracket_integer.py
+python3 checks/limit_bracket_mpmath.py
+python3 checks/fixed_latitude_mpmath.py
+```
+
+The integer bracket check uses only the Python standard library. The other two use `mpmath` (replayed with version 1.3.0). These scripts check the numerical enclosures in Appendix A, not the full proof.
