@@ -1,24 +1,18 @@
 # Math research notebook
 
-A working index of conjectures, partial results, and proof attempts. Each entry records the exact question, what has been checked, and what still needs a proof.
+Conjectures, partial results, and proof attempts, with the scope and verification status of each claim recorded separately.
 
-## Active projects
+[Verification ledger](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [New problem template](docs/problem-template.md)
 
-| Project | Question | Status |
-| --- | --- | --- |
-| [Thomson problem, 11 charges](thomson-11.md) | Which configuration of 11 identical charges on a sphere minimizes total Coulomb energy? | **Open here.** Partial bounds and a local result; global optimality remains unproved. |
-| [Three charged rings](three-rings.md) | How does the minimizing twist change as three equally populated rigid rings move farther apart on a sphere? | **Private proof draft.** A constrained model, separate from the unrestricted Thomson problem. |
+## Results and open problems
 
-## How results are marked
+| Project | Mathematical status | Lean | Review |
+| --- | --- | --- | --- |
+| [Thomson problem for 11 charges](results/thomson-11/) | Global problem open here. The checkpoint establishes bounds and local minimality only. | Not formalized | [Status](results/thomson-11/REVIEW.md) |
+| [Twist transition for three charged rings](results/three-charged-rings/) | Proof draft for a constrained model. Novelty unconfirmed. | Not formalized | [Status](results/three-charged-rings/REVIEW.md) |
 
-- **Conjecture:** A precise statement without a proof.
-- **Numerical evidence:** A computation suggests a result but does not certify it.
-- **Proof draft:** An argument is written down and may still contain gaps.
-- **Machine-checked:** A named checker has verified the exact statement and its listed assumptions.
-- **Published:** A publication is linked, with its review status stated separately.
+Each project has an exact question, its current scope, primary references, and a review record. Exact arithmetic, Lean kernel checks, AI critique, and human review are recorded separately. An unposted proof or check is not available for public replay.
 
-## Review
+## Background
 
-Substantive proof claims receive an adversarial review from Claude Fable 5.2 High. AI review, exact-arithmetic scripts, Lean verification, and human review are recorded separately. None by itself establishes that a result is new. Full proof drafts are not included in this initial index.
-
-[Template for a new problem](problem-template.md)
+This notebook adopts the result-per-folder and verification-ledger pattern from [Cinna Davis’s solved-conjectures catalogue](https://github.com/1337isnot1337/solved-conjectures). The projects, notes, and review records here are separate.
